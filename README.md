@@ -17,7 +17,7 @@
 
 ## Open source
 
-Merged into [LiveKit Agents](https://github.com/livekit/agents), the framework a lot of production voice AI agents run on:
+12 pull requests merged into [LiveKit Agents](https://github.com/livekit/agents), the framework a lot of production voice AI agents run on. Each change landed in both the Python and Node.js SDKs.
 
 | Change | Python | Node |
 |---|---|---|
@@ -25,11 +25,6 @@ Merged into [LiveKit Agents](https://github.com/livekit/agents), the framework a
 | `service_tier` on the Responses API LLM | [#5346](https://github.com/livekit/agents/pull/5346) | [#1206](https://github.com/livekit/agents-js/pull/1206) |
 | `service_tier` in CompletionUsage | [#5341](https://github.com/livekit/agents/pull/5341) | [#1205](https://github.com/livekit/agents-js/pull/1205) |
 | `max_output_tokens` on the Responses API LLM | [#5449](https://github.com/livekit/agents/pull/5449) | [#1252](https://github.com/livekit/agents-js/pull/1252) |
-
-In review:
-
-| Change | Python | Node |
-|---|---|---|
 | Preserve caller ID on Twilio Elastic SIP Trunking warm transfers (example) | [#8323](https://github.com/livekit/agents/pull/8323) | [#2922](https://github.com/livekit/agents-js/pull/2922) |
 | Preserve caller ID on Telnyx warm transfers (docs) | [#7310](https://github.com/livekit/agents/pull/7310) | [#2511](https://github.com/livekit/agents-js/pull/2511) |
 
